@@ -78,3 +78,4 @@ mutation_rate = (
 ) * 100
 
 print(f"\nMutation Rate: {mutation_rate:.2f}%")
+Author: Bhavya Thakuria
